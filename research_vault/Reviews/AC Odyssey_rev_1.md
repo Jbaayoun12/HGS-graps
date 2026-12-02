@@ -1,0 +1,12 @@
+# Review Excerpt: [[AC Odyssey]]
+
+- **Release Year:** 2018
+- **Sentiment:** #Positive
+- **Playtime at Review:** 58.3 hrs
+- **Detected Terms:** #history #realistic
+
+## Review Text
+
+> IMO the best AC game thus far, followed closely by Black Flag, even though this one came out a few years ago now. Played mostly on PS4 when it first came out so I actually have more like 200hrs in it. Obviously there are both good and bad things, most of the bad things though are simply the franchise selling cosmetics for WAY too much, even years after it came out, and also the fact that you need DLC's to actually finish the full story. If you don't you're kinda left on a cliffhanger and it is unfortunate to get to that and just be disappointed that you've gotta spend another $50 to be satisfied with the ending. Of course this is an AC game so the gameplay itself is largely rinse and repeat from all the other more recent games, but if you've played them before you're gonna be prepared for that. But I will say the combat is way better than it was in previous games, seems like they just finetuned the combat from Origins. Whenever I get a new AC game I know what im gonna get gameplay wise, but it's the stories that make me, and many others, always come back for more. As someone who enjoys learning about history, the series itself is really great in that aspect. They truly do make an effort to be as realistic as possible when it comes to various peoples/societies and its clear that they do their research in many areas. Obviously that does not include all the mythology stuff that they're getting more and more into lately. This game in particular feels more like the devs wanted to show how ancient Greeks genuinely believed the world around them worked, instead of just throwing in a bunch of mythology stuff for funsies. I might be biased though because Ancient Greece is one of my favorite areas of history to study so the premise is right up my alley anyways. Also I REALLY liked how you could choose who to play, it makes things more interesting for sure. Additionally, I loved the incorporation of Ithaca from Homer's The Iliad (aka The Odyssey), that classic is so fascinating in many ways so it was neat to be able to explore the island and uncover various artifacts directly relating to the story.
+
+Basically, if you like history, ancient Greece and their mythology, or the AC franchise in general, give it a go. But do try to get the DLC's at a reduced price bc that part is BS to me.
